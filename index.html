@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The End Is the Start Of A New Branch</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at center, #0a0a0a, #000000);
+      color: #e5e5e5;
+      overflow-x: hidden;
+    }
+
+    section {
+      padding: 100px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* glowing orb */
+    .orb {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ff4d4d, transparent);
+      margin: 20px auto;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.6; }
+      50% { transform: scale(1.3); opacity: 1; }
+    }
+
+    .btn {
+      padding: 12px 28px;
+      border: 1px solid white;
+      background: transparent;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+    }
+
+    /* cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    /* split glow for duality */
+    .duality {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .half {
+      flex: 1;
+      min-width: 250px;
+      padding: 30px;
+      border-radius: 15px;
+    }
+
+    .evil { background: rgba(255,0,0,0.1); }
+    .good { background: rgba(0,150,255,0.1); }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>The End Is the Start</h1>
+    <div class="orb"></div>
+    <p>He ended the world… and found nothing waiting for him.</p>
+    <button class="btn">Enter Story</button>
+  </section>
+
+  <section>
+    <h2>The End</h2>
+    <p>
+      The villain won. The world collapsed. Silence consumed everything.
+      No screams. No resistance. No meaning.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Realization</h2>
+    <p>
+      Alone for years, he questioned everything.
+      The faces of those he erased… never left him.
+      Was pain truly something to erase?
+    </p>
+  </section>
+
+  <section>
+    <h2>The Restart</h2>
+    <p>
+      He rewound existence itself.
+      And saw something he never understood before —
+      joy born from struggle.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Truth</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Pain</h3>
+        <p>Not a curse. A contrast that gives life meaning.</p>
+      </div>
+      <div class="card">
+        <h3>Happiness</h3>
+        <p>Only exists because something once hurt.</p>
+      </div>
+      <div class="card">
+        <h3>Balance</h3>
+        <p>A perfect world without pain is imperfect.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Sacrifice</h2>
+    <p>
+      He became the villain again — not to win,
+      but to fall.
+      To make heroes stronger.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Twist</h2>
+    <p>
+      The heroes were not pure.
+      Victory was not earned.
+    </p>
+  </section>
+
+  <section>
+    <h2>The New Branch</h2>
+    <div class="duality">
+      <div class="half evil">
+        <h3>Power of Darkness</h3>
+        <p>An ability feared by all.</p>
+      </div>
+      <div class="half good">
+        <h3>Heart of Light</h3>
+        <p>Used to protect, not destroy.</p>
+      </div>
+    </div>
+    <p>
+      A new hero rose.
+      Called a devil.
+      But he kept saving everyone.
+    </p>
+  </section>
+
+  <section>
+    <h2>What Is a Hero?</h2>
+    <p>
+      Not the one who wins.
+      But the one who earns the victory.
+    </p>
+    <button class="btn">Chapter 1</button>
+  </section>
+
+  <footer>
+    © 2026 The End Is the Start Of A New Branch
+  </footer>
+
+</body>
+</html>
